@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Agent skill at `skills/leptosbook/SKILL.md`, shipped in the crate so
+  [Symposium](https://symposium.dev) can install it for projects that depend on
+  leptosbook.
+
 ## [0.2.0] - 2026-09-27
 
 ### Added

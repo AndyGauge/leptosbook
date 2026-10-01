@@ -240,6 +240,12 @@ trunk serve --open
 - [Cookbook](https://andygauge.github.io/leptosbook) — task-focused recipes
 - [API docs](https://docs.rs/leptosbook) — rustdoc
 
+### For AI coding agents
+
+leptosbook ships an agent skill in [`skills/`](skills/leptosbook/SKILL.md). If you
+use [Symposium](https://symposium.dev), it is installed automatically for any
+project that depends on `leptosbook`, so your agent knows the real API.
+
 ## Roadmap
 
 - Wire `SwipeConfig` (keyboard/mouse toggles) into `<Folio>`

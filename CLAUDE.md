@@ -84,12 +84,23 @@ drive turns — there is no prop-drilling.
   feature breaks the default build.
 - **CSS is injected via the `*_CSS` constants** behind an `inject_css` prop
   (default `true`). Don't add a build step for styles.
-- **Docs must match the real API.** README, GUIDE, and the cookbook describe
-  exact signatures; when you change a public signature, update all three. A
+- **Docs must match the real API.** README, GUIDE, the cookbook, and the agent
+  skill (`skills/leptosbook/SKILL.md`) describe exact signatures; when you change
+  a public signature, update all four. A
   prior pass shipped a fabricated API — verify against `src/` before writing
   examples.
 - **Known gap:** `SwipeConfig` is a builder for user code; it is *not* wired into
   `<Folio>` yet (Folio honors only `threshold`). Don't document it as if it is.
+
+## Agent skill (Symposium)
+
+`skills/leptosbook/SKILL.md` is an agent skill for downstream users, delivered by
+[Symposium](https://symposium.dev). A `leptosbook/SYMPOSIUM.toml` in
+`symposium-dev/recommendations` points at this crate (`source.cargo =
+"leptosbook"`); Symposium then reads `skills/` from the published crate, so skill
+changes reach users only after a release. Validate with `cargo agents plugin
+validate skills/` (`cargo install symposium --git
+https://github.com/symposium-dev/symposium`).
 
 ## Releasing
 
@@ -100,5 +111,6 @@ triggers `.github/workflows/publish.yml` to `cargo publish`. Publishing requires
 the `CARGO_REGISTRY_TOKEN` repo secret. crates.io versions are immutable — a bad
 release means cutting a new patch, never re-tagging.
 
-The published package ships only `src/` + docs + licenses; `examples/`,
+The published package ships only `src/` + `skills/` + docs + licenses (`skills/`
+must ship: Symposium reads the agent skill from the crates.io package); `examples/`,
 `cookbook/`, `.github/`, and `.claude/` are excluded via `Cargo.toml` `exclude`.
