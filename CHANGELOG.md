@@ -7,11 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-11-30
+
 ### Added
 
 - Agent skill at `skills/leptosbook/SKILL.md`, shipped in the crate so
   [Symposium](https://symposium.dev) can install it for projects that depend on
   leptosbook.
+
+### Changed
+
+- Require Leptos `0.9.0-rc1` (and `leptos_meta` `0.9.0-rc1`), up from
+  `0.9.0-alpha`.
 
 ## [0.2.0] - 2026-09-27
 
@@ -80,6 +87,7 @@ First public release, extracted from a real-world Leptos app.
 - Carousel / wrap-around mode.
 - Virtualization for very large lists.
 
-[Unreleased]: https://github.com/AndyGauge/leptosbook/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/AndyGauge/leptosbook/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/AndyGauge/leptosbook/releases/tag/v0.2.1
 [0.2.0]: https://github.com/AndyGauge/leptosbook/releases/tag/v0.2.0
 [0.1.0]: https://github.com/AndyGauge/leptosbook/releases/tag/v0.1.0

@@ -19,7 +19,7 @@ Gesture-driven book navigation, context-driven state, and a PWA install prompt. 
 
 ```toml
 [dependencies]
-leptos = { version = "0.9.0-alpha", features = ["csr"] }
+leptos = { version = "0.9.0-rc1", features = ["csr"] }
 leptosbook = "0.2"
 ```
 

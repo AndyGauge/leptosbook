@@ -36,6 +36,6 @@ Targets Leptos `0.9`. Add it with:
 
 ```toml
 [dependencies]
-leptos = { version = "0.9.0-alpha", features = ["csr"] }
+leptos = { version = "0.9.0-rc1", features = ["csr"] }
 leptosbook = "0.2"
 ```
